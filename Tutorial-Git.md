@@ -14,3 +14,5 @@
 + bajar denuevo
 + force (no recomendado)
 + google
+
+git ignore
