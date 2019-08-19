@@ -18,3 +18,4 @@
    - [Constructores](Constructores)
    - [Ejercicios](Ejercicios)
 5. Patrones (TBD)
+6. [FAQ](FAQ)

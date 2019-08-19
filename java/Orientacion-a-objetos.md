@@ -1,10 +1,5 @@
-que significa esto
-para que sirve
+# Programacion orientada a objetos
 
-polimorfismo
+Es un paradigma de programacion que consisten en estructurar y modelar los problemas en base a objetos, como estructuras de encapsulamiento de acciones, y usar los datos de estos objetos para modelar la logica del programa.
 
-clase vs objeto
-funcion vs metodo
-puntero vs referencia
-
-ejemplo a la C de un objeto + metodo
+Descripcion de las 5 propiedades
