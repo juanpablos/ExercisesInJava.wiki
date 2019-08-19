@@ -1,10 +1,12 @@
+# Requerimientos del curso
+
 Para el curso necesitaran recordar Java (o aprender si son una generacion muy nueva). En esta pagina encontraran lo basico que deben saber sobre la sintaxis de Java, como se estructura un programa y un repaso de las estructuras de datos que vieron en Algoritmos.
 
-# Java
+## Java
 
 Java es un lenguaje orientado a objetos, que se adhiere a la programacion orientada a objetos (OOP en ingles). En Java todo lo que programen debe estar dentro de una clase, y las operaciones se llaman metodos en vez de funciones. Para ver mas de esto leer aqui
 
-## Java vs Python
+### Java vs Python
 
 Python es un lenguaje multi-paradigma. Esto significa que puede ser usado orientado a objetos, u otras orientaciones. Java por el contrario es orientado a objetos, lo que enfuerza un estilo de programacion (esto puede ser una ventaja o desventaja dependiendo de como lo miren).
 
@@ -17,13 +19,13 @@ En Python ustedes pueden hacer clases si lo desean, pero esto no es un requerimi
 * En Java si queremos ejecutar una clase esta debe tener un metodo `main` -> En Python el archivo se ejecuta en orden sequencialmente.
 * En Java debemos primero compilar nuestro archivo antes de usarlo, creando un archivo `.class` -> En Python se compila nuestro archivo a un archivo `.pyc`, pero se hace automaticamente.
 
-## Sintaxis de Java
+### Sintaxis de Java
 
 Java es conocido por ser un lenguaje _verboso_. Esto significa que uno debe escribir mucho para hacer cualquier cosa. Es por esto que se recomienda utilizar algun IDE para el curso. El IDE puede ayudarlos a autocompletar el nombre de los metodos y variables.
 
 Ser verboso no es necesariamente algo negativo. Cuantas veces han visto un codigo en Python sin entender lo que hace. En Java como por convencion cada nombre de clase y metodo es autoexplicativo, mirando un trozo de codigo rapidamente entenderan lo que se esta haciendo.
 
-### Clases
+#### Clases
 
 En Java todo debe ser una clase. Imaginen una clase como un contenedor de funcionalidades y variables, que potencialmente puede ser reutilizado varias veces.
 
@@ -37,7 +39,7 @@ public class MiPrimeraClase {
 
 Para que esta clase sea valida, debe estar contenida en un archivo llamado `MiPrimeraClase.java`.
 
-### Metodos
+#### Metodos
 
 En Java los metodos corresponden a las operaciones propias de cada uno de los objetos que podemos crear a partir de las clases. Los metodos tienen la siguiente sintaxis `<modificador> <tipo de retorno> <nombre>(<parametros>)`. Los parametros del metodo tambien deben tener los tipos de cada una de las variables que se le estan pasando. Aqui un ejemplo.
 
@@ -62,7 +64,7 @@ public class MiPrimeraClase {
 }
 ```
 
-### Variables
+#### Variables
 
 Para crear variables en Java deben usar la siguiente sintaxis `<modificador> <tipo de la variable> <nombre>`. Es decir, a diferencia de Python, deben indicar quien puede ver la variable (esto lo veremos mas a fondo mas adelante en el curso), y tambien de que tipo es la variable (`int`, `double`, `String`, etc).
 Agrandemos nuestro clase anterior:
@@ -91,7 +93,7 @@ public class MiPrimeraClase {
 
 Si queremos definir el valor de una de estas variables cuando creamos el objeto, debemos usar un Constructor.
 
-### Constructores
+#### Constructores
 
 Como hemos visto, Java necesita de una clase para funcionar. Ademas, cada clase puede tener variables y metodos dentro de ella.
 Las clases por si solas solo definen algo asi como el esqueleto de nuestros objetos. Digamos que nos gustaria definir una clase que represente a una persona:
@@ -119,7 +121,7 @@ public class Persona {
 
 Aqui estamos inicializando el la variable `nombre` de `Persona`, con el nombre que le asignemos. Ignoren el `this`, esto es materia del curso que no necesitan saber inmediatamente.
 
-### Objetos
+#### Objetos
 
 Como hemos dicho, si las clases son _esqueletos_, entonces como creamos objetos. En Java todo objeto debe ser creado usando el keyword `new` de la siguiente forma.
 
@@ -131,7 +133,7 @@ Persona unaPersona = new Persona("Pedrito");
 
 En este caso estamos haciendo uso de la clase `Persona` que hicimos antes, y la estamos iniciando con el nombre `Pedrito`.
 
-### Ejecutar una clase
+#### Ejecutar una clase
 
 Hasta ahora hemos visto como declarar y programar, pero, como se ejecutan los programas en Java?
 En Java se necesita de un metodo especial, llamado `main`, que debe tener la siguiente firma `public static void main(String[] argv)`. Durante el curso veremos que significa cada uno de estas palabras, pero por mientras veamos simplemente como imprimir algo en pantalla:
@@ -144,7 +146,9 @@ public class ClaseParaImprimir {
 }
 ```
 
-# Estructuras de datos
+----
+
+## Estructuras de datos
 
 En el curso se asume que ya saben estructuras de datos basicas. Esto porque uno de los requisitos de CC3002 es precisamente CC3001 - Algoritmos y estructuras de datos.
 
@@ -152,7 +156,7 @@ Estamos interesados en que sepan cuando corresponde aplicar cada una de ellas, m
 Para los controles no nos interesa que se aprenda los metodos de cada una de estas estructuras de memoria, sino que privilegiamos que sepa cuando usarlos y cuales existen. Por ejemplo, si no recuerda que existe el metodo `get()`, es suficiente que diga `obtener()`.
 Para las tareas, sin embargo, si necesita utilizar los metodos correspondientes ya que necesitamos que el programa funcione.
 
-## Listas
+### Listas
 
 Las listas sirven principalmente para almacenar informacion, comunmente secuencial (pero sin requerir que lo sea), de forma que se tenga una coleccion de elementos sobre los cuales se pueda iterar o recorrer para hacer operaciones sobre estos.
 
@@ -180,7 +184,7 @@ Lo que ve entre `<>` en el codigo se conoce como operador diamante, y se usa par
 
 Puede encontrar un ejemplo de como usar listas en el siguiente enlace que lo llevara a una de las carpetas del repositorio: [datastruct/ArrayListEx.java](https://github.com/juanpablos/ExercisesInJava/blob/master/src/main/java/com/cc3002/datastruct/ArrayListEx.java);
 
-## Mapas o Diccionarios
+### Mapas o Diccionarios
 
 Los diccionarios (o mapas) son estructuras de datos que nos permiten, asi como las listas, guardar elementos de forma ordenada. Sin embargo, los mapas se distinguen de las listas en que el orden mas que representar el orden de inserción, representa la correspondencia entre 2 elementos. Imaginen una tabla en Excel con 2 columnas. En la primera columna tenemos el nombre de una persona (un `String`) y en la segunda columna tenemos su edad (un `int`). De esta forma mantenemos una asociación de 2 elementos. Al primer elemento (en este caso el nombre), se le llama la _llave_ o `key`, y al segundo valor (la edad) se le llama _valor_ o `value`.
 
