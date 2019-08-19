@@ -1,3 +1,13 @@
+# Instalaciones y Configuraciones para el curso
+
+## Java
+
+### Instalacion
+
+### Configuracion
+
+## Entorno de desarrollo (IDE)
+
 Instalar Java
 variables ambiente
 verificar instalacion
