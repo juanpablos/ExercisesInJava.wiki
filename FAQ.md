@@ -56,3 +56,26 @@ onePerson.eat(apple)
 Aqui tenemos una estructura `person`, que tiene un puntero a una funcion `eat` que recibe 1 parametro, que es un puntero a "cualquier cosa". Luego podemos llamar a la funcion `eat` como si `onePerson` fuera un objeto, pasando alguna variable `apple`.
 
 Las desventajas de esto son claramente que la funcion `eat` no esta definida dentro de `person`, `person` solo contiene un puntero a esta.
+
+## `==` vs `.equals()`
+
+Construyendo sobre que ya entiende el concepto de referencia, la diferencia es la siguiente: `==` compara referencias, que si los trozos de memoria definidos por lo objetos comparados son la misma. En cambio `.equals()` llama al metodo `equals` definido en la clase `Object`. Por defecto, `Object` hace exactamente `==` entre los objetos comparados. Pero como sabemos, si es un metodo, podemos especializarlo. En este caso, hacemos un _Override_ de `equals` y definimos las condiciones explicitas en las cuales consideramos que un objeto es igual a otro. Puede ver un ejemplo de esto en el siguiente link del repositorio: [java/objects](https://github.com/juanpablos/ExercisesInJava/tree/master/src/main/java/com/cc3002/java/objects).
+
+Recuerde que se pide expresamente que si se hace _override_ a `equals`, este debe ir acompañado de un _override_ a `hascode`. Este ultimo metodo se usa para encontrar la representacion del objeto al momento de insertarlo en algun mapa o representacion de _hash_. Si no define esto, puede caer en bugs del estilo:
+
+```java
+...
+Map<CustomObject, Integer> mapa = new Hashmap<>();
+CustomObject object1 = new CustomObject();
+CustomObject object2 = new CustomObject();
+
+System.out.println(object1.equals(object2)) // -> retornaria true
+
+mapa.put(object1, 100); // se agrega object1
+mapa.put(object2, 1000); // se agrega object2
+// se supone que ambos objetos son el "mismo" objeto (definido por nosotros), pero...
+System.out.println(mapa.get(object1)) // -> retornaria 100
+System.out.println(mapa.get(object2)) // -> retornaria 1000
+```
+
+Como puede ver el valor no se reemplazo. Esto puede ser intensional, pero en caso de no serlo, es un bug que en un software grande y complejo, es casi imposible de diagnosticar y puede causar gigantes dolores de cabeza.
