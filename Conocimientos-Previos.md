@@ -13,7 +13,6 @@ Python es un lenguaje multi-paradigma. Esto significa que puede ser usado orient
 Comparando Python estructuralmente con Java podemos hacer a las siguientes observaciones:
 En Python ustedes pueden hacer clases si lo desean, pero esto no es un requerimiento. En Java si lo es.
 
-
 |                              Java                               |                        Python                         |
 | :-------------------------------------------------------------: | :---------------------------------------------------: |
 |               todo debe estar dentro de una clase               |        basta con que este dentro de un archivo        |
@@ -21,10 +20,6 @@ En Python ustedes pueden hacer clases si lo desean, pero esto no es un requerimi
 |               extension de lo archivos es `.java`               |          extension de los archivos es `.py`           |
 |    para ejecutar una clase esta debe tener un metodo `main`     | para ejecutar un archivo se corre en orden sequencial |
 |          archivo de compilarse a `.class` manualmente           |        se crea archivo `.pyc` automaticamente         |
-
-
-
-* En Java debemos primero compilar nuestro archivo antes de usarlo, creando un archivo `.class` -> En Python se compila nuestro archivo a un archivo `.pyc`, pero se hace automaticamente.
 
 ### Sintaxis de Java
 
