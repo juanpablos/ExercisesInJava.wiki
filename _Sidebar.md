@@ -4,10 +4,10 @@
 2. Sobre el curso:
    - [Ambientes de programacion](Ambientes-de-programacion)
    - [Git y Github](Git-y-Github)
-   - [Tareas](Sobre-las-tareas)
-   - [Recomendaciones generales](Recomendaciones-Generales)
+   - [Tareas (TBD)](Sobre-las-tareas)
+   - [Recomendaciones generales (TBD)](Recomendaciones-Generales)
 3. Tutoriales
-   - [Git](Git)
+   - [Git (Tarea 0)](Git)
 4. Java
    - [Orientacion a objetos](Orientacion-a-objetos)
    - [Introduccion a Java](Introduccion-a-Java)
