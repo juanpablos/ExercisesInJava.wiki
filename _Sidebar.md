@@ -1,6 +1,6 @@
 # Indice
 
-1. [Conocimientos previos necesarios](conocimientos-previos.md)
+1. [[Conocimientos previos necesarios|conocimientos-previos.md]]
 2. Sobre el curso:
    - [Ambientes de programacion](sobre-el-curso/ambientes-programacion.md)
    - [Git y Github](sobre-el-curso/git-y-github.md)
