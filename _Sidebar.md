@@ -2,7 +2,7 @@
 
 1. [Conocimientos previos necesarios](conocimientos-previos)
 2. Sobre el curso:
-   - [Ambientes de programacion](sobre-el-curso/ambientes-programacion)
+   - [Ambientes de programacion](ambientes-programacion)
    - [Git y Github](sobre-el-curso/git-y-github)
    - [Tareas](sobre-el-curso/tareas)
    - [Recomendaciones generales](sobre-el-curso/recomendaciones-generales)
