@@ -14,13 +14,13 @@ Comparando Python estructuralmente con Java podemos hacer a las siguientes obser
 En Python ustedes pueden hacer clases si lo desean, pero esto no es un requerimiento. En Java si lo es.
 
 <center>
-|                                     Java                                      |                                    Python                                    |
-| :---------------------------------------------------------------------------: | :--------------------------------------------------------------------------: |
-|                      todo debe estar dentro de una clase                      |                   basta con que este dentro de un archivo                    |
-|        archivos deben tener el mismo nombre que la clase que contienen        |                archivos pueden tener el nombre que uno quiera                |
-|                      extension de lo archivos es `.java`                      |                      extension de los archivos es `.py`                      |
-|           para ejecutar una clase esta debe tener un metodo `main`            |            para ejecutar un archivo se corre en orden sequencial             |
-| primero compilar nuestro archivo antes de usarlo, creando un archivo `.class` | se compila nuestro archivo a un archivo `.pyc`, pero se hace automaticamente |
+|                              Java                               |                        Python                         |
+| :-------------------------------------------------------------: | :---------------------------------------------------: |
+|               todo debe estar dentro de una clase               |        basta con que este dentro de un archivo        |
+| archivos deben tener el mismo nombre que la clase que contienen |    archivos pueden tener el nombre que uno quiera     |
+|               extension de lo archivos es `.java`               |          extension de los archivos es `.py`           |
+|    para ejecutar una clase esta debe tener un metodo `main`     | para ejecutar un archivo se corre en orden sequencial |
+|          archivo de compilarse a `.class` manualmente           |        se crea archivo `.pyc` automaticamente         |
 </center>
 
 
