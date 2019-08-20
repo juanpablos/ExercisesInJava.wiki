@@ -12,7 +12,7 @@
 4. Java
    - [Orientacion a objetos](Orientacion-a-objetos)
    - [Introduccion a Java](Introduccion-a-Java)
-   - [Objetos (TBD)](Objetos)
+   - [Objetos](Objetos)
    - [Constructores (TBD)](Constructores)
    - [Visibilidad (TBD)](Visibilidad)
    - [Metodos estaticos (TBD)](Metodos-estaticos)
