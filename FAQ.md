@@ -95,3 +95,14 @@ List<int> lista = new ArrayList<>();
  ```java
  List<Integer> lista = new ArrayList<>();
  ```
+
+## `this` vs `super`
+
+- pseudovariables
+- constructores
+- desambiguacion
+- identificacion de si mismo
+
+## Overloading
+
+## Overriding

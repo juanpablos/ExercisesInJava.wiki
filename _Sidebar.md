@@ -13,7 +13,7 @@
    - [Orientacion a objetos](Orientacion-a-objetos)
    - [Introduccion a Java](Introduccion-a-Java)
    - [Objetos](Objetos)
-   - [Constructores (TBD)](Constructores)
+   - [Constructores (WIP)](Constructores)
    - [Visibilidad (TBD)](Visibilidad)
    - [Metodos estaticos (TBD)](Metodos-estaticos)
    - [Lookup (TBD)](Lookup)
