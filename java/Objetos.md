@@ -26,4 +26,4 @@ Considerando que es un objeto, lo mas simple es intentar describirlo usando sus 
 
 1. Los objetos se crean usando el keyword `new`.
 2. Los objetos son una instancia de una clase.
-3. Los objetos se comparan usando `equals`, no `==`. Mas detalles en [`==` vs `.equals()`](FAQ#vs-equals).
+3. Los objetos se comparan usando `equals`, no `==`. Mas detalles en [`==` vs `.equals()`](FAQ#-vs-equals).
