@@ -61,3 +61,21 @@ public class UnaClase {
 ```
 
 Mas detalles respecto a esto lo encontrara en la pagina de [Metodo Estaticos](Metodos-estaticos).
+
+## Paquetes
+
+Probablemente hasta ahora, cada vez que programaban algo dejaban sus archivos en a misma carpeta, lo cual no era mucho problema porque seguramente eran pocos en numero. Cuando los programas crecen el numero de archivos puede crecen a miles, y teniendo todo junto no es la mejor forma de organizar y estructurar un proyecto. Cada lenguaje provee su propia forma de solucionar este problema, con librerias, modulos, paquetes, etc. Java permite usar paquetes para organizar el codigo y los archivos. Esto se representa en el sistema de archivos como carpetas.
+
+Para usar paquetes debe escribir en la primera linea del archivo: `package el-paquete-al-que-pertenece`. Los paquete se separan con un punto (`.`), indicando que es un _subpaquete_. Si utiliza un IDE, luego de escribir ese encabezado puede pedirle que le mueva el archivo a la carpeta que corresponda.
+
+Esto programaticamente se ve asi:
+
+```java
+package cc3002.wiki;
+
+public class EjemploPaquetes {
+    ...
+}
+```
+
+Aqui estamos diciendo que nuestra clase `EjemploPaquetes` esta en el paquete `cc3002.wiki`, que se traduce en carpetas a `cc3002/wiki`.
