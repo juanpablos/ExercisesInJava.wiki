@@ -79,3 +79,19 @@ System.out.println(mapa.get(object2)) // -> retornaria 1000
 ```
 
 Como puede ver el valor no se reemplazo. Esto puede ser intensional, pero en caso de no serlo, es un bug que en un software grande y complejo, es casi imposible de diagnosticar y puede causar gigantes dolores de cabeza.
+
+## Tipos primitivos como objetos
+
+Como sabemos los tipos primitivos no son objetos, sino mas bien informacion pura del tipo en cuestion. Sin embargo, en caso de que queramos indicar que una lista contiene enteros, lo siguiente no funciona:
+
+```java
+// esto no funciona
+List<int> lista = new ArrayList<>();
+```
+
+ La razon es que el operador diamante recibe solo objetos como indicadores. Pero si un `int` no es un objeto como podemos indicar esto?
+ En Java todos los tipos primitivos tienen su equivalente en objetos para este tipo de cosas: un `int` se representa como objeto como la clase `Integer`. Un `double` como `Double`, `char` como `Char`, y asi. Luego, ahora podemos hacer esto que si es valido:
+
+ ```java
+ List<Integer> lista = new ArrayList<>();
+ ```
