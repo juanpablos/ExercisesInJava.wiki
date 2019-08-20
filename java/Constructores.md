@@ -1,4 +1,4 @@
-# Inicializando los objetos (WIP)
+# Inicializando los objetos
 
 Los objetos deben iniciar sus variables e iniciar a sus super clases. En particular, todo objeto es una instancia de la clase `Object`. Es importante entender que un objeto no es solo definido por lo implementado en la clase especificamente, sino que tambien viene definido por su herencia, mas detalles de esto se vera en otra pagina.
 
