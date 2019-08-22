@@ -98,10 +98,25 @@ List<int> lista = new ArrayList<>();
 
 ## `this` vs `super`
 
-- pseudovariables
-- constructores
-- desambiguacion
-- identificacion de si mismo
+`this` y `super` son de esas variables que salen en todos lados y tienen mil y un usos. En Java, estas palabras tienen 3 usos bien definidos que son explorados en mayor detenimiento en su respectiva pagina. Aqui sus usos:
+
+* **Pseudovariables**: `this` y `super` cumplen su funcion como pseudovariables al actuar como referencias al hacer el lookup de metodos y variables. Puede leer mas sobre esto en las pagina de [Lookup](Lookup).
+* **Constructores**: `this` y `super` tambien son usados como constructores, para referirse a otro constructor de la misma clase, o al de la super clase, respectivamente. Puede leer mas sobre esto en la pagina de [Constructores](Constructores).
+* **Identificacion de si mismo**: puede usar `this` para referirse al objeto que recibio el mensaje. Puede usar esto para retornarse a si mismo, o pasarse a si mismo como parametro. Esto lo puede ver en uso en [Objetos](Objetos).
+* **Desambiguacion**: similar a su uso como pseudovariables para el lookup, pero con variables. `this` corresponde a las varibles partiendo la busqueda desde la clase donde llego el mensaje, y `super` comienza buscando en la superclase de la clase donde esta `super`. Dentro de un constructor, uno puede desambiguar la variable que esta asignando usando `this` o `super`. Por ejemplo considere el siguiente codigo, donde los nombres de los argumentos son los mismos de la variable a donde los queremos asignar. Puede leer mas en [Objetos](Objetos), [Herencia](Herencia) y [Constructores](Constructores).
+
+```java
+class Persona {
+    private String nombre;
+    public Persona(String nombre) {
+        // tenemos que el argumento `nombre` tiene el mismo identificador que la variable `nombre`
+        // para desambiguar el uso de `nombre = nombre`, se usa `this` para referirse a la variable
+        // del objeto. Tambien funciona con `super` para asignar a una superclase, pero no se recomienda
+        // usarlo, porque una mejor practica es simplemente llamar al constructor de la superclase.
+        this.nombre = nombre;
+    }
+}
+```
 
 ## Overloading
 
