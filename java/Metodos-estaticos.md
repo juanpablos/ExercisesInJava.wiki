@@ -113,9 +113,14 @@ class Persona {
 
 Tenemos 2 metodos que hacen lo mismo, `mayorDe18` y `staticMayorDe18`, con la diferencia que uno es estatico. El metodo `mayorDe18` es algo que ya conocemos, es un metodo de instancia y no hay problema con el. Sin embargo, el metodo `staticMayorDe18` no es valido. El codigo anterior no compila porque los metodos estaticos no pueden acceder a variables de instancia del objeto. La razon de esto es que si no se crea un instancia de `Persona`, entonces la variable `edad` no existiria.
 
-sin this ni super
+TODO
+
+> sin this ni super
 
 ## Usos
-main
-metodos generales
-acciones
+
+TODO
+
+> main
+> metodos generales
+> acciones

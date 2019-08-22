@@ -1,3 +1,5 @@
+TODO
+
 ayudas
 - dise;ar en papel con UML
 - pensar en cajitas por modulos/usos
@@ -5,3 +7,5 @@ ayudas
 - cuanta abstraccion se necesita? experiencia
 - no tratar de hacerlo perfecto a la primera
 - pensar, conversar, dibujar, google
+
+- recomendaciones de tareas pasadas

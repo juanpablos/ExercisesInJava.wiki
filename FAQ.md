@@ -169,3 +169,9 @@ A cambio de esto, el *Overloading* tiene severas desventajas que se ilustran en 
 Primero lea sobre [que es la firma de un metodo](#que-es-la-firma-de-un-metodo).
 
 El *Overriding* corresponde a declarar un nuevo metodo con la misma firma, pero en una subclase, no puede ser la misma clase porque sino no compila. Esto es una de las bases de la herencia, donde se tiene un metodo que describe el funcionamiento general o particular de la clase padre, y la subclase redefine el metodo (hace *overriding*) para cambiar la funcionalidad del metodo.
+
+## TODO: all todos
+
+> por que ejercicio de lookup private
+
+> por que metodos estaticos, se buscan?
