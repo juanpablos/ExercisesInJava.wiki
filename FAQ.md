@@ -61,7 +61,7 @@ Las desventajas de esto son claramente que la funcion `eat` no esta definida den
 
 Construyendo sobre que ya entiende el concepto de referencia, la diferencia es la siguiente: `==` compara referencias, que si los trozos de memoria definidos por lo objetos comparados son la misma. En cambio `.equals()` llama al metodo `equals` definido en la clase `Object`. Por defecto, `Object` hace exactamente `==` entre los objetos comparados. Pero como sabemos, si es un metodo, podemos especializarlo. En este caso, hacemos un _Override_ de `equals` y definimos las condiciones explicitas en las cuales consideramos que un objeto es igual a otro. Puede ver un ejemplo de esto en el siguiente link del repositorio: [java/objects](https://github.com/juanpablos/ExercisesInJava/tree/master/src/main/java/com/cc3002/java/objects).
 
-Recuerde que se pide expresamente que si se hace _override_ a `equals`, este debe ir acompañado de un _override_ a `hascode`. Este ultimo metodo se usa para encontrar la representacion del objeto al momento de insertarlo en algun mapa o representacion de _hash_. Si no define esto, puede caer en bugs del estilo:
+Recuerde que se pide expresamente que si se hace _override_ a `equals`, este debe ir acompaï¿½ado de un _override_ a `hascode`. Este ultimo metodo se usa para encontrar la representacion del objeto al momento de insertarlo en algun mapa o representacion de _hash_. Si no define esto, puede caer en bugs del estilo:
 
 ```java
 ...
@@ -118,6 +118,52 @@ class Persona {
 }
 ```
 
+## Que es la firma de un metodo
+
+La firma de un metodo corresponde a un conjunto de cosas, primero es importante entender las partes de la declaracion de un metodo.
+
+```java
+public String int2String(int valor) { ... }
+```
+
+* `public` corresponde al "modificador de visibilidad" o simplemente "modificador" del metodo.
+* `String`, en este caso, corresponde al valor de retorno del metodo.
+* `int2String` corresponde al nombre de nuestro metodo.
+* `int valor` es el argumento del metodo, pueden haber mas de 1.
+
+La *firma* de un metodo se define como el conjunto de `nombre + lista de parametros`, donde lista de parametros es una coleccion de tipos. Entonces en este caso, la firma de nuestro metodo es `int2String + [int]`. Consideremos los siguientes 2 metodos:
+
+```java
+// este hace print del resultado
+public void int2String(int valor) { ... }
+// este hace print del resultado en output
+public void int2String(int valor, PrintStream output) { ... }
+```
+
+Entre estos 2 metodo nuevos, el primero no compila. La razon es que la firma del metodo es la misma, y Java no permite que esto sea posible (que tiene sentido, no hay como saber cual de los 2 se llama).
+Veamos la firma de ambos metodos. Los 3 metodos tienen el mismo nombre. El primer metodo que tenemos (el original) tiene firma `int2String + [int]`, nuestro primer metodo nuevo tambien tiene firma `int2String + [int]`. Si bien el tipo de retorno es distinto, esto no se incluye en la firma asi que no es suficiente para diferenciar 2 metodos. Nuestro segundo metodo nuevo tiene firma `int2String + [int, PrintStream]`, que es distinta al resto, asi que es valido.
+
+Otro factor que influye es el orden en que aparecen los argumentos:
+
+```java
+// este hace print del resultado
+public void ejemplo(int valor1, String valor2) { ... }
+// este hace print del resultado en output
+public void ejemplo(String valor1, int valor2) { ... }
+```
+
+Esto es valido porque la firma de ambos metodos es distinta, uno tiene `ejemplo + [int, String]` y el otro `ejemplo + [String, int]`.
+
 ## Overloading
 
+Primero lea sobre [que es la firma de un metodo](#que-es-la-firma-de-un-metodo).
+
+El *Overloading* corresponde a declarar metodos con el mismo nombre, pero distinta firma, es decir, variar el orden, tipos o cantidad de argumentos del metodo. La finalidad de hacer esto es discutible, pero se usa regularmente para disminuir la poblacion del espacio de nombre de una clase (cada nuevo metodo agrega un nuevo que recordar), y para crear la ilusion de una interfaz "maestra" que permite usar el mismo nombre y hacer distintas operaciones.
+
+A cambio de esto, el *Overloading* tiene severas desventajas que se ilustran en los [ejercicios](Ejercicios#overloading), que pueden resultar en *bugs* casi imposibles de detectar que pueden hacer perder millones de dolares a una empresa.
+
 ## Overriding
+
+Primero lea sobre [que es la firma de un metodo](#que-es-la-firma-de-un-metodo).
+
+El *Overriding* corresponde a declarar un nuevo metodo con la misma firma, pero en una subclase, no puede ser la misma clase porque sino no compila. Esto es una de las bases de la herencia, donde se tiene un metodo que describe el funcionamiento general o particular de la clase padre, y la subclase redefine el metodo (hace *overriding*) para cambiar la funcionalidad del metodo.
