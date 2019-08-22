@@ -118,6 +118,8 @@ class Persona {
 }
 ```
 
+Recuerde que `this` y `super` referencian al mismo objeto, y ese objeto corresponde al objeto que recibio el mensaje.
+
 ## Que es la firma de un metodo
 
 La firma de un metodo corresponde a un conjunto de cosas, primero es importante entender las partes de la declaracion de un metodo.
