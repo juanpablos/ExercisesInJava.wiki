@@ -4,6 +4,10 @@ Los objetos deben iniciar sus variables e iniciar a sus super clases. En particu
 
 Un ejemplo muy burdo de esto podria ser que para que usted naciera (existiera), primero debieron haber nacido sus padres, y asi sucesivamente. Con un objeto es algo similar. Antes de que un objeto se inicie, primero se inician sus clases padres, o super clases.
 
+## Por que se necesitan
+
+Bueno, todas las clases necesitan inicializarse, por lo que todas necesitan de un constructor. Ademas, si tenemos una clase, esto significa que esta es subclase de `Object`, como un hijo no puede nacer sin sus padres, necesitamos inicializarlo tambien. Finalmente, si tenemos variables dentro de la clase, necesitamos inicializarlas en alguna "parte", esta "parte" es un constructor.
+
 ## Como se hace
 
 Similar a un metodo, pero con el nombre de la clase como nombre. Consideremos una clase Persona que tiene un `nombre` y `edad`.
