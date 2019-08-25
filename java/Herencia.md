@@ -6,7 +6,7 @@ Una de las principales caracteristicas de los lenguajes orientados a objetos, es
 
 La jerarquia de clases comunmente se imagina como cajitas. Cada cajita apunta a otra mas arriba y se forma una especie de dependencia lineal en una direccion. Aqui entra en ayuda un lenguaje orientado al modelamiento de clases y objetos, [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language).
 
-TODO: image showing hierarchy.
+![Un ejemplo de jerarquia](http://yuml.me/44ce26da.png)
 
 En Java es importante notar que todas las clases que implementen, siempre su clase superior sera `Object`, es decir, todas la clases heredan de `Object`. Por que? Bueno, ya vimos los constructores, que eran para iniciar variables y estados de cada clase. Sin embargo, los constructores que implementamos nosotros basicamente hacen super poco para el sistema mismo, asignan variables y eso, pero donde se reserva la memoria, se guardan los valores, se crean los objetos? Todo eso y mas lo hace el constructor de la clase `Object`, esta es la clase responsable de hacer toda la parte de *bajo nivel*.
 
