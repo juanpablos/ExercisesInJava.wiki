@@ -13,8 +13,8 @@ Descargue Git desde el siguiente link: https://git-scm.com/downloads. En Linux y
 Configure su identidad para firmar los cambios que haga al codigo. Abra consola y escriba lo siguiente (si esta en Windows abra `git bash`):
 
 ```bash
-$ git config --global user.name "Su nombre"
-$ git config --global user.email suEmail@mail.cl
+git config --global user.name "Su nombre"
+git config --global user.email suEmail@mail.cl
 ```
 
 ### Como funciona
