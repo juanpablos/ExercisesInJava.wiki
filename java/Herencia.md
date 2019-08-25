@@ -51,9 +51,13 @@ Hay una cosa bien interesante de las interfaces, y es que como representan un ti
 
 ## Clases abstractas
 
-> extiende solo 1
+> una clase solo puede extender una sola otra clase. Si quieres tipos -> interfaces
 
-> no se pueden instanciar
+> no se pueden instanciar, son incompletas. Fuera de eso son como cualquier otra clase, pueden tener metodos, variables y constructores. Puede tener metodos con abstract, diciendo que las subclases los implementaran. Podemos tener una clase abstracta sin metodos abstract.
+
+> no usar como tipo, porque no lo son. Java lo permite, pero no lo hagan
+
+> son abstracciones -> funcionalidades genericas, cosas comunes entre todas las subclases
 
 ## Polimorfismo
 
