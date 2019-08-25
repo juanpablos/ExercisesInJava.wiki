@@ -97,3 +97,51 @@ class Persona {
     }
 }
 ```
+
+## Referencia por defecto
+
+Hemos visto algunos usos de `this` y `super`. En la siguiente pagina de [Constructores](Constructores) vera comportamientos por defecto del compilador de Java, usando `super` para completar el inicio de las super clases cuando el programador olvida hacerlo. Resulta que el compilador rellena nuestro codigo con un detalle mas, que entendera y produndizara en la seccion de [Lookup](Lookup).
+
+Cuando programamos algo como lo siguiente:
+
+```java
+class Persona {
+    private int edad;
+    // en el constructor iniciamos la variable a algun valor
+    ...
+    public void print(String cosaImprimir) {
+        System.out.println(cosaImprimir);
+    }
+
+    public boolean mayor18() {
+        return edad >= 18;
+    }
+
+    public void imprimirSiMayor18() {
+        print(Boolean.toString(mayor18()));
+    }
+}
+```
+
+Es claro que hacer un codigo asi en la vida real no tiene mucha utilidad, pero por brevedad usaremos este ejemplo. Estoy seguro todos entendemos lo que esta haciendo el codigo. El metodo `print` escribe en pantalla lo que le pasan como argumento. El metodo `mayor18` retorna un valor de verdad sobre si la persona es o no mayor de edad. El metodo `imprimirSiMayor18` simplemente combina los 2, llamando el metodo `print` con el resultado en `String` del metodo `mayor18`. Esto es todo entendible para nosotros y no nos genera dudas, pero resulta que el compilador no quiere ambiguedades y, a lo que no le antepongamos `super`, el compilador le pondra `this`. Entonces, el codigo anterior para el compilador se ve de la siguiente manera:
+
+```java
+class Persona {
+    private int edad;
+    // en el constructor iniciamos la variable a algun valor
+    ...
+    public void print(String cosaImprimir) {
+        System.out.println(cosaImprimir);
+    }
+
+    public boolean mayor18() {
+        return this.edad >= 18;
+    }
+
+    public void imprimirSiMayor18() {
+        this.print(Boolean.toString(this.mayor18()));
+    }
+}
+```
+
+Esto es parecido a como en Python tienen que anteponer `self` a las variables y metodos de intancia.
