@@ -18,7 +18,7 @@
 git ignore
 
 
-####
+#### TODO
 -edit a file from github
 -edit the same file locally, same lines, and make commit
 -git pull -> conflict! git es dificil, eso ocurre cuando hace cambios y las lineas de versionamiento cambian. Aqui para arreglarlo abren el archivo y ver las lineas que quieren mantener. Esto se escapa de los contenidos del curso y lo aprenderal a la mala mas adelante. Es importante que sigan los pasos normales cuando se trabaja solo:

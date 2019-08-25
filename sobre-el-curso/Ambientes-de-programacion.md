@@ -8,8 +8,9 @@ Este curso se dicta en Java, por lo que como minimo deberan instalar la version 
 
 ### Instalacion
 
-Para instalar Java pueden hacerlo desde la pagina [oficial de Oracle](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html), pero pide registrarse ~~y que asco~~.
+Para instalar Java pueden hacerlo desde la pagina [oficial de Oracle](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html), pero pide registrarse ~~no gracias~~.
 Estan las siguientes alternativas (son basicamente lo mismo):
+
 * **[OpenJDK](https://adoptopenjdk.net/)**: es la version de codigo abierto de Java. Para efectos del curso, es lo mismo.
 * **[JDK Builds](http://jdk.java.net/)**: recopilador de las versiones JDK de Java.
 * **[OpenJDK 2](https://openjdk.java.net/)**: pagina oficial que recopila las versiones _Open_ de Java.
