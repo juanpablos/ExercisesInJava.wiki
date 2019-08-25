@@ -16,7 +16,7 @@
    - [Constructores](Constructores)
    - [Visibilidad](Visibilidad)
    - [Metodos estaticos](Metodos-estaticos)
-   - [Herencia (TODO)](Herencia)
+   - [Herencia (WIP)](Herencia)
    - [Lookup (TODO)](Lookup)
    - [Ejercicios (TODO)](Ejercicios)
 5. Patrones (TODO)
