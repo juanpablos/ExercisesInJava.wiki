@@ -10,7 +10,7 @@
    - [Repositorio de ejercicios (TODO)](Repositorio)
    - [Git (Tarea 0 - TODO)](Git)
 4. [Java](Java-Index)
-   - [Orientacion a objetos](java/Orientacion-a-objetos)
+   - [Orientacion a objetos](Orientacion-a-objetos)
    - [Introduccion a Java](Introduccion-a-Java)
    - [Objetos](Objetos)
    - [Constructores](Constructores)
