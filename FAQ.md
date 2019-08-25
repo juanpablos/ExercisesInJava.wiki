@@ -61,7 +61,7 @@ Las desventajas de esto son claramente que la funcion `eat` no esta definida den
 
 Construyendo sobre que ya entiende el concepto de referencia, la diferencia es la siguiente: `==` compara referencias, que si los trozos de memoria definidos por lo objetos comparados son la misma. En cambio `.equals()` llama al metodo `equals` definido en la clase `Object`. Por defecto, `Object` hace exactamente `==` entre los objetos comparados. Pero como sabemos, si es un metodo, podemos especializarlo. En este caso, hacemos un _Override_ de `equals` y definimos las condiciones explicitas en las cuales consideramos que un objeto es igual a otro. Puede ver un ejemplo de esto en el siguiente link del repositorio: [java/objects](https://github.com/juanpablos/ExercisesInJava/tree/master/src/main/java/com/cc3002/java/objects).
 
-Recuerde que se pide expresamente que si se hace _override_ a `equals`, este debe ir acompa�ado de un _override_ a `hascode`. Este ultimo metodo se usa para encontrar la representacion del objeto al momento de insertarlo en algun mapa o representacion de _hash_. Si no define esto, puede caer en bugs del estilo:
+Recuerde que se pide expresamente que si se hace _override_ a `equals`, este debe ir acompañado de un _override_ a `hascode`. Este ultimo metodo se usa para encontrar la representacion del objeto al momento de insertarlo en algun mapa o representacion de _hash_. Si no define esto, puede caer en bugs del estilo:
 
 ```java
 ...
