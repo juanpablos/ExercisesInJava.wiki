@@ -15,3 +15,6 @@ clase abstracta interfaz, herencia?
 
 
 para que sirven los constructores
+
+
+agregar que se rellena con this si no tiene super -> objetos

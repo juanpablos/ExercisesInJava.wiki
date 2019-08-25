@@ -15,7 +15,7 @@
    - [Objetos](Objetos)
    - [Constructores](Constructores)
    - [Visibilidad](Visibilidad)
-   - [Metodos estaticos (WIP)](Metodos-estaticos)
+   - [Metodos estaticos](Metodos-estaticos)
    - [Herencia (TODO)](Herencia)
    - [Lookup (TODO)](Lookup)
    - [Ejercicios (TODO)](Ejercicios)
