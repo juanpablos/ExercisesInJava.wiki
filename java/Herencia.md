@@ -51,8 +51,9 @@ Hay una cosa bien interesante de las interfaces, y es que como representan un ti
 
 ## Clases abstractas
 
-extiende solo 1
-nose pueden instanciar
+> extiende solo 1
+
+> no se pueden instanciar
 
 ## Polimorfismo
 
@@ -60,15 +61,29 @@ Ver [FAQ](FAQ#polimorfirmo)
 
 ## Principio de Liskov
 
+> si una propiedad se cumple para un supertipo, se tiene que cumplir para un subtipo
+
+> Es decir, si tu funcion recibe SeresVivos, tambien le puedes pasar Humanos. Pero si tu funcion recibe Humanos, no tiene porque cumplirse para SeresVivos.
+
 ## Usos - Por que necesitamos esto
 
 ### Polimorfismo, again
 
+> List l = new ArrayList()
+
 ### Reutilizacion de funcionalidades
+
+> heredar de Hashmap para tener acceso a get y put esta mal
+
+> heredar de abstractList, o de ArrayList porque queremos mejorar como se almacenan los objetos, como se implementan los metodos, pero nos justaria mantener la intefaz y lo que ya esta implementado
 
 ### Especializacion de clases
 
-## Conceptos avanzados
+> Estamos modelando animales. Tenemos una clase Animal que define varios metodos que todos los animales poseen, como comer, moverse, hacer sonidos, etc. Ahora, en el mundo no existe un "animal", existen perros, aves, peces, pero no "animal". Entonces podemos extender de Animal y hacer nuestra clase Pez, que redefine algunos metodos como comer y moverse, y ademas agrega metodos como nadar. En las Aves agregamos el metodo volar. Y en ese estilo vamos "agregando" cosas a nuestra clase inicial Animal.
+
+> Que tal esto? Esto es lo que se conoce como "class specialization", porque tenemos una clase base Animal, y le vamos agregando cosas, pero no cualquier cosa, cosas que tienen sentido. En este caso, estoy seguro que a tod@s nos hace sentido la composicion de jerarquia que creamos. No estamos reutilizando el codigo de Animal, lo estamos extendiendo.
+
+## Conceptos avanzados (TODO: no lo necesitan para el C1)
 
 ### Extendiendo interfaces
 
