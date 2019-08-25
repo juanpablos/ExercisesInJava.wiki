@@ -18,7 +18,7 @@
    - [Metodos estaticos](Metodos-estaticos)
    - [Herencia (WIP)](Herencia)
    - [Lookup (TODO)](Lookup)
-   - [Ejercicios (TODO)](Ejercicios)
+   - [Ejercicios](Ejercicios)
 5. Patrones (TODO)
 6. [Convenciones (TODO)](Convenciones)
 7. [FAQ](FAQ)
